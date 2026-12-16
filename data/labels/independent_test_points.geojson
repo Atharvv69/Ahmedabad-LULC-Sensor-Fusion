@@ -1,0 +1,7512 @@
+{
+  "type": "FeatureCollection",
+  "name": "independent_test_points",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::32643"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_001",
+        "block_id": 20,
+        "fold_id": 3,
+        "x_utm": 235675,
+        "y_utm": 2540475,
+        "lon": 72.42228359,
+        "lat": 22.95154022,
+        "tier3_map_class": 4,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2026-05-08",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          235675.0,
+          2540475.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_002",
+        "block_id": 1,
+        "fold_id": 1,
+        "x_utm": 246475,
+        "y_utm": 2560525,
+        "lon": 72.52422173,
+        "lat": 23.13416638,
+        "tier3_map_class": 2,
+        "wc2021_class": 5,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          246475.0,
+          2560525.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_003",
+        "block_id": 5,
+        "fold_id": 2,
+        "x_utm": 237245,
+        "y_utm": 2553985,
+        "lon": 72.43527715,
+        "lat": 23.07370717,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2026-01-27",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          237245.0,
+          2553985.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_004",
+        "block_id": 7,
+        "fold_id": 4,
+        "x_utm": 254035,
+        "y_utm": 2553825,
+        "lon": 72.59907324,
+        "lat": 23.07483828,
+        "tier3_map_class": 1,
+        "wc2021_class": 1,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          254035.0,
+          2553825.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_005",
+        "block_id": 3,
+        "fold_id": 3,
+        "x_utm": 256385,
+        "y_utm": 2561015,
+        "lon": 72.6208532,
+        "lat": 23.14007854,
+        "tier3_map_class": 4,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          256385.0,
+          2561015.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_006",
+        "block_id": 23,
+        "fold_id": 1,
+        "x_utm": 257875,
+        "y_utm": 2538495,
+        "lon": 72.63894148,
+        "lat": 22.937039,
+        "tier3_map_class": 4,
+        "wc2021_class": 5,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2024-02-13",
+        "imagery_source": "Vivid Advanced (GE01, 0.46m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          257875.0,
+          2538495.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_007",
+        "block_id": 15,
+        "fold_id": 1,
+        "x_utm": 236025,
+        "y_utm": 2542395,
+        "lon": 72.42536597,
+        "lat": 22.96892235,
+        "tier3_map_class": 4,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2026-05-08",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          236025.0,
+          2542395.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_008",
+        "block_id": 21,
+        "fold_id": 4,
+        "x_utm": 244625,
+        "y_utm": 2539875,
+        "lon": 72.50959909,
+        "lat": 22.94751928,
+        "tier3_map_class": 5,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2026-05-08",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          244625.0,
+          2539875.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_009",
+        "block_id": 8,
+        "fold_id": 0,
+        "x_utm": 255395,
+        "y_utm": 2555645,
+        "lon": 72.61204934,
+        "lat": 23.09146579,
+        "tier3_map_class": 1,
+        "wc2021_class": 4,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          255395.0,
+          2555645.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_010",
+        "block_id": 8,
+        "fold_id": 0,
+        "x_utm": 255295,
+        "y_utm": 2558155,
+        "lon": 72.61067283,
+        "lat": 23.11410488,
+        "tier3_map_class": 3,
+        "wc2021_class": 4,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          255295.0,
+          2558155.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_011",
+        "block_id": 5,
+        "fold_id": 2,
+        "x_utm": 237645,
+        "y_utm": 2553905,
+        "lon": 72.43919217,
+        "lat": 23.07304854,
+        "tier3_map_class": 4,
+        "wc2021_class": 3,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2026-01-27",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          237645.0,
+          2553905.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_012",
+        "block_id": 5,
+        "fold_id": 2,
+        "x_utm": 239815,
+        "y_utm": 2554815,
+        "lon": 72.46020276,
+        "lat": 23.08160262,
+        "tier3_map_class": 1,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2026-01-27",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          239815.0,
+          2554815.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_013",
+        "block_id": 14,
+        "fold_id": 3,
+        "x_utm": 263595,
+        "y_utm": 2550935,
+        "lon": 72.69277618,
+        "lat": 23.05014353,
+        "tier3_map_class": 4,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2026-05-16",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          263595.0,
+          2550935.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_014",
+        "block_id": 22,
+        "fold_id": 0,
+        "x_utm": 251485,
+        "y_utm": 2538625,
+        "lon": 72.57665154,
+        "lat": 22.93727334,
+        "tier3_map_class": 1,
+        "wc2021_class": 1,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2024-01-05",
+        "imagery_source": "Vivid Advanced (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          251485.0,
+          2538625.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_015",
+        "block_id": 2,
+        "fold_id": 2,
+        "x_utm": 249135,
+        "y_utm": 2564915,
+        "lon": 72.54945839,
+        "lat": 23.17419167,
+        "tier3_map_class": 4,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          249135.0,
+          2564915.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_016",
+        "block_id": 15,
+        "fold_id": 1,
+        "x_utm": 235975,
+        "y_utm": 2545165,
+        "lon": 72.42440456,
+        "lat": 22.99391175,
+        "tier3_map_class": 4,
+        "wc2021_class": 3,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2026-05-08",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          235975.0,
+          2545165.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_017",
+        "block_id": 21,
+        "fold_id": 4,
+        "x_utm": 241845,
+        "y_utm": 2534925,
+        "lon": 72.4833346,
+        "lat": 22.90241888,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2024-01-05",
+        "imagery_source": "Vivid Advanced (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          241845.0,
+          2534925.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_018",
+        "block_id": 9,
+        "fold_id": 1,
+        "x_utm": 265825,
+        "y_utm": 2557985,
+        "lon": 72.71345025,
+        "lat": 23.11409377,
+        "tier3_map_class": 4,
+        "wc2021_class": 4,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-05-16",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          265825.0,
+          2557985.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_019",
+        "block_id": 3,
+        "fold_id": 3,
+        "x_utm": 260255,
+        "y_utm": 2562345,
+        "lon": 72.65841443,
+        "lat": 23.1526485,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          260255.0,
+          2562345.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_020",
+        "block_id": 22,
+        "fold_id": 0,
+        "x_utm": 251035,
+        "y_utm": 2536325,
+        "lon": 72.5726366,
+        "lat": 22.9164479,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2024-01-05",
+        "imagery_source": "Vivid Advanced (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          251035.0,
+          2536325.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_021",
+        "block_id": 17,
+        "fold_id": 3,
+        "x_utm": 249385,
+        "y_utm": 2542745,
+        "lon": 72.55551964,
+        "lat": 22.9741434,
+        "tier3_map_class": 5,
+        "wc2021_class": 4,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          249385.0,
+          2542745.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_022",
+        "block_id": 3,
+        "fold_id": 3,
+        "x_utm": 259305,
+        "y_utm": 2564325,
+        "lon": 72.64882971,
+        "lat": 23.17038111,
+        "tier3_map_class": 5,
+        "wc2021_class": 3,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          259305.0,
+          2564325.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_023",
+        "block_id": 7,
+        "fold_id": 4,
+        "x_utm": 248615,
+        "y_utm": 2553445,
+        "lon": 72.54626656,
+        "lat": 23.07059605,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          248615.0,
+          2553445.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_024",
+        "block_id": 11,
+        "fold_id": 0,
+        "x_utm": 246325,
+        "y_utm": 2548015,
+        "lon": 72.52482647,
+        "lat": 23.02124209,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          246325.0,
+          2548015.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_025",
+        "block_id": 18,
+        "fold_id": 4,
+        "x_utm": 254765,
+        "y_utm": 2545635,
+        "lon": 72.60750043,
+        "lat": 23.00102765,
+        "tier3_map_class": 5,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          254765.0,
+          2545635.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_026",
+        "block_id": 16,
+        "fold_id": 2,
+        "x_utm": 244415,
+        "y_utm": 2546195,
+        "lon": 72.50650578,
+        "lat": 23.00452439,
+        "tier3_map_class": 1,
+        "wc2021_class": 1,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          244415.0,
+          2546195.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_027",
+        "block_id": 15,
+        "fold_id": 1,
+        "x_utm": 239295,
+        "y_utm": 2544825,
+        "lon": 72.45682428,
+        "lat": 22.99136658,
+        "tier3_map_class": 2,
+        "wc2021_class": 5,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-05-08",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          239295.0,
+          2544825.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_028",
+        "block_id": 8,
+        "fold_id": 0,
+        "x_utm": 256525,
+        "y_utm": 2555205,
+        "lon": 72.62314347,
+        "lat": 23.08766098,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          256525.0,
+          2555205.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_029",
+        "block_id": 13,
+        "fold_id": 2,
+        "x_utm": 255475,
+        "y_utm": 2551585,
+        "lon": 72.61347677,
+        "lat": 23.05483412,
+        "tier3_map_class": 3,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          255475.0,
+          2551585.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_030",
+        "block_id": 6,
+        "fold_id": 3,
+        "x_utm": 242645,
+        "y_utm": 2557725,
+        "lon": 72.48731858,
+        "lat": 23.10830596,
+        "tier3_map_class": 4,
+        "wc2021_class": 3,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2026-01-27",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          242645.0,
+          2557725.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_031",
+        "block_id": 16,
+        "fold_id": 2,
+        "x_utm": 246325,
+        "y_utm": 2542765,
+        "lon": 72.52569067,
+        "lat": 22.97386092,
+        "tier3_map_class": 1,
+        "wc2021_class": 4,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          246325.0,
+          2542765.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_032",
+        "block_id": 18,
+        "fold_id": 4,
+        "x_utm": 254505,
+        "y_utm": 2541325,
+        "lon": 72.60565159,
+        "lat": 22.96208924,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-02-20",
+        "imagery_source": "Vivid Mosaic Metro (LG02, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          254505.0,
+          2541325.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_033",
+        "block_id": 6,
+        "fold_id": 3,
+        "x_utm": 245525,
+        "y_utm": 2558945,
+        "lon": 72.51521411,
+        "lat": 23.11976133,
+        "tier3_map_class": 1,
+        "wc2021_class": 4,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          245525.0,
+          2558945.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_034",
+        "block_id": 21,
+        "fold_id": 4,
+        "x_utm": 243595,
+        "y_utm": 2536275,
+        "lon": 72.5001587,
+        "lat": 22.91487174,
+        "tier3_map_class": 1,
+        "wc2021_class": 3,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2024-01-05",
+        "imagery_source": "Vivid Advanced (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          243595.0,
+          2536275.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_035",
+        "block_id": 11,
+        "fold_id": 0,
+        "x_utm": 243425,
+        "y_utm": 2551185,
+        "lon": 72.49602227,
+        "lat": 23.04940556,
+        "tier3_map_class": 4,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-05-08",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          243425.0,
+          2551185.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_036",
+        "block_id": 7,
+        "fold_id": 4,
+        "x_utm": 253735,
+        "y_utm": 2557435,
+        "lon": 72.59556693,
+        "lat": 23.10737528,
+        "tier3_map_class": 5,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          253735.0,
+          2557435.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_037",
+        "block_id": 5,
+        "fold_id": 2,
+        "x_utm": 241285,
+        "y_utm": 2559245,
+        "lon": 72.47379334,
+        "lat": 23.12181125,
+        "tier3_map_class": 1,
+        "wc2021_class": 4,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2026-01-27",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          241285.0,
+          2559245.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_038",
+        "block_id": 8,
+        "fold_id": 0,
+        "x_utm": 259065,
+        "y_utm": 2557235,
+        "lon": 72.64760412,
+        "lat": 23.10635433,
+        "tier3_map_class": 5,
+        "wc2021_class": 4,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          259065.0,
+          2557235.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_039",
+        "block_id": 23,
+        "fold_id": 1,
+        "x_utm": 256985,
+        "y_utm": 2537225,
+        "lon": 72.63046798,
+        "lat": 22.92544696,
+        "tier3_map_class": 1,
+        "wc2021_class": 4,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2024-02-13",
+        "imagery_source": "Vivid Advanced (GE01, 0.46m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          256985.0,
+          2537225.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_040",
+        "block_id": 14,
+        "fold_id": 3,
+        "x_utm": 261715,
+        "y_utm": 2549805,
+        "lon": 72.6746149,
+        "lat": 23.03967549,
+        "tier3_map_class": 5,
+        "wc2021_class": 4,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          261715.0,
+          2549805.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_041",
+        "block_id": 6,
+        "fold_id": 3,
+        "x_utm": 247375,
+        "y_utm": 2555545,
+        "lon": 72.53382589,
+        "lat": 23.08936006,
+        "tier3_map_class": 5,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          247375.0,
+          2555545.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_042",
+        "block_id": 15,
+        "fold_id": 1,
+        "x_utm": 238835,
+        "y_utm": 2542205,
+        "lon": 72.45278395,
+        "lat": 22.96765031,
+        "tier3_map_class": 5,
+        "wc2021_class": 3,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-05-08",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          238835.0,
+          2542205.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_043",
+        "block_id": 23,
+        "fold_id": 1,
+        "x_utm": 257485,
+        "y_utm": 2535385,
+        "lon": 72.63562833,
+        "lat": 22.90891214,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2024-02-13",
+        "imagery_source": "Vivid Advanced (GE01, 0.46m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          257485.0,
+          2535385.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_044",
+        "block_id": 0,
+        "fold_id": 0,
+        "x_utm": 236665,
+        "y_utm": 2564115,
+        "lon": 72.42787751,
+        "lat": 23.16503005,
+        "tier3_map_class": 5,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2026-01-27",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          236665.0,
+          2564115.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_045",
+        "block_id": 16,
+        "fold_id": 2,
+        "x_utm": 245755,
+        "y_utm": 2541075,
+        "lon": 72.52041332,
+        "lat": 22.95852183,
+        "tier3_map_class": 5,
+        "wc2021_class": 3,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2025-10-13",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          245755.0,
+          2541075.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_046",
+        "block_id": 3,
+        "fold_id": 3,
+        "x_utm": 260175,
+        "y_utm": 2565485,
+        "lon": 72.65714026,
+        "lat": 23.1809775,
+        "tier3_map_class": 5,
+        "wc2021_class": 5,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          260175.0,
+          2565485.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_047",
+        "block_id": 4,
+        "fold_id": 4,
+        "x_utm": 265155,
+        "y_utm": 2559645,
+        "lon": 72.70665749,
+        "lat": 23.12898207,
+        "tier3_map_class": 4,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2024-03-26",
+        "imagery_source": "Vivid Advanced (WV02, 0.50m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          265155.0,
+          2559645.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_048",
+        "block_id": 21,
+        "fold_id": 4,
+        "x_utm": 246395,
+        "y_utm": 2536355,
+        "lon": 72.52742471,
+        "lat": 22.91602097,
+        "tier3_map_class": 4,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2024-01-05",
+        "imagery_source": "Vivid Advanced (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          246395.0,
+          2536355.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_049",
+        "block_id": 1,
+        "fold_id": 1,
+        "x_utm": 245445,
+        "y_utm": 2561415,
+        "lon": 72.51402248,
+        "lat": 23.14204017,
+        "tier3_map_class": 5,
+        "wc2021_class": 3,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          245445.0,
+          2561415.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_050",
+        "block_id": 1,
+        "fold_id": 1,
+        "x_utm": 247485,
+        "y_utm": 2562445,
+        "lon": 72.53376057,
+        "lat": 23.15164868,
+        "tier3_map_class": 4,
+        "wc2021_class": 3,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          247485.0,
+          2562445.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_051",
+        "block_id": 0,
+        "fold_id": 0,
+        "x_utm": 237225,
+        "y_utm": 2565145,
+        "lon": 72.43316574,
+        "lat": 23.17441413,
+        "tier3_map_class": 4,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2026-01-27",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          237225.0,
+          2565145.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_052",
+        "block_id": 21,
+        "fold_id": 4,
+        "x_utm": 243345,
+        "y_utm": 2535065,
+        "lon": 72.49792362,
+        "lat": 22.90391325,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2024-01-05",
+        "imagery_source": "Vivid Advanced (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          243345.0,
+          2535065.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_053",
+        "block_id": 7,
+        "fold_id": 4,
+        "x_utm": 248185,
+        "y_utm": 2558965,
+        "lon": 72.54116544,
+        "lat": 23.12034874,
+        "tier3_map_class": 4,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          248185.0,
+          2558965.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_054",
+        "block_id": 19,
+        "fold_id": 0,
+        "x_utm": 261575,
+        "y_utm": 2540955,
+        "lon": 72.674619,
+        "lat": 22.95977558,
+        "tier3_map_class": 5,
+        "wc2021_class": 3,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-01-16",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          261575.0,
+          2540955.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_055",
+        "block_id": 5,
+        "fold_id": 2,
+        "x_utm": 239865,
+        "y_utm": 2557575,
+        "lon": 72.46022207,
+        "lat": 23.10651787,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-01-27",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          239865.0,
+          2557575.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_056",
+        "block_id": 14,
+        "fold_id": 3,
+        "x_utm": 263725,
+        "y_utm": 2549045,
+        "lon": 72.69433464,
+        "lat": 23.0331028,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-05-16",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          263725.0,
+          2549045.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_057",
+        "block_id": 13,
+        "fold_id": 2,
+        "x_utm": 259265,
+        "y_utm": 2551575,
+        "lon": 72.6504439,
+        "lat": 23.05529784,
+        "tier3_map_class": 5,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          259265.0,
+          2551575.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_058",
+        "block_id": 5,
+        "fold_id": 2,
+        "x_utm": 238645,
+        "y_utm": 2556825,
+        "lon": 72.44844788,
+        "lat": 23.09955753,
+        "tier3_map_class": 5,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2026-01-27",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          238645.0,
+          2556825.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_059",
+        "block_id": 13,
+        "fold_id": 2,
+        "x_utm": 254115,
+        "y_utm": 2552425,
+        "lon": 72.60007788,
+        "lat": 23.06221457,
+        "tier3_map_class": 4,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          254115.0,
+          2552425.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_060",
+        "block_id": 0,
+        "fold_id": 0,
+        "x_utm": 235425,
+        "y_utm": 2561205,
+        "lon": 72.41627921,
+        "lat": 23.13857187,
+        "tier3_map_class": 1,
+        "wc2021_class": 3,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2026-02-26",
+        "imagery_source": "Vivid (LG02, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          235425.0,
+          2561205.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_061",
+        "block_id": 2,
+        "fold_id": 2,
+        "x_utm": 253105,
+        "y_utm": 2565205,
+        "lon": 72.58816511,
+        "lat": 23.17740764,
+        "tier3_map_class": 4,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          253105.0,
+          2565205.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_062",
+        "block_id": 7,
+        "fold_id": 4,
+        "x_utm": 254015,
+        "y_utm": 2553395,
+        "lon": 72.59894707,
+        "lat": 23.07095439,
+        "tier3_map_class": 1,
+        "wc2021_class": 3,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          254015.0,
+          2553395.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_063",
+        "block_id": 9,
+        "fold_id": 1,
+        "x_utm": 264055,
+        "y_utm": 2554715,
+        "lon": 72.69668177,
+        "lat": 23.08432739,
+        "tier3_map_class": 1,
+        "wc2021_class": 5,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2026-05-16",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          264055.0,
+          2554715.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_064",
+        "block_id": 8,
+        "fold_id": 0,
+        "x_utm": 257755,
+        "y_utm": 2558045,
+        "lon": 72.63469405,
+        "lat": 23.11347393,
+        "tier3_map_class": 4,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          257755.0,
+          2558045.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_065",
+        "block_id": 3,
+        "fold_id": 3,
+        "x_utm": 255295,
+        "y_utm": 2563175,
+        "lon": 72.60986947,
+        "lat": 23.15941237,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          255295.0,
+          2563175.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_066",
+        "block_id": 8,
+        "fold_id": 0,
+        "x_utm": 254255,
+        "y_utm": 2554155,
+        "lon": 72.6011664,
+        "lat": 23.07784928,
+        "tier3_map_class": 1,
+        "wc2021_class": 4,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          254255.0,
+          2554155.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_067",
+        "block_id": 24,
+        "fold_id": 2,
+        "x_utm": 265725,
+        "y_utm": 2536865,
+        "lon": 72.71568917,
+        "lat": 22.92344623,
+        "tier3_map_class": 1,
+        "wc2021_class": 1,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2024-02-13",
+        "imagery_source": "Vivid Advanced (GE01, 0.46m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          265725.0,
+          2536865.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_068",
+        "block_id": 15,
+        "fold_id": 1,
+        "x_utm": 240855,
+        "y_utm": 2544855,
+        "lon": 72.47202557,
+        "lat": 22.99188083,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-05-08",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          240855.0,
+          2544855.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_069",
+        "block_id": 12,
+        "fold_id": 1,
+        "x_utm": 251455,
+        "y_utm": 2547065,
+        "lon": 72.57499966,
+        "lat": 23.01344283,
+        "tier3_map_class": 1,
+        "wc2021_class": 1,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          251455.0,
+          2547065.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_070",
+        "block_id": 9,
+        "fold_id": 1,
+        "x_utm": 262945,
+        "y_utm": 2555085,
+        "lon": 72.68579545,
+        "lat": 23.08750862,
+        "tier3_map_class": 4,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2026-05-16",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          262945.0,
+          2555085.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_071",
+        "block_id": 20,
+        "fold_id": 3,
+        "x_utm": 238845,
+        "y_utm": 2535525,
+        "lon": 72.4540096,
+        "lat": 22.90736785,
+        "tier3_map_class": 5,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2024-10-17",
+        "imagery_source": "Vivid Advanced (WV02, 0.50m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          238845.0,
+          2535525.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_072",
+        "block_id": 9,
+        "fold_id": 1,
+        "x_utm": 263505,
+        "y_utm": 2557055,
+        "lon": 72.6909549,
+        "lat": 23.10536978,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-05-16",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          263505.0,
+          2557055.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_073",
+        "block_id": 0,
+        "fold_id": 0,
+        "x_utm": 239685,
+        "y_utm": 2560365,
+        "lon": 72.45799153,
+        "lat": 23.13166761,
+        "tier3_map_class": 4,
+        "wc2021_class": 3,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2026-01-27",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          239685.0,
+          2560365.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_074",
+        "block_id": 14,
+        "fold_id": 3,
+        "x_utm": 265895,
+        "y_utm": 2551355,
+        "lon": 72.71514546,
+        "lat": 23.05426042,
+        "tier3_map_class": 4,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2026-05-16",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          265895.0,
+          2551355.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_075",
+        "block_id": 7,
+        "fold_id": 4,
+        "x_utm": 249235,
+        "y_utm": 2558625,
+        "lon": 72.55146656,
+        "lat": 23.11743968,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          249235.0,
+          2558625.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_076",
+        "block_id": 16,
+        "fold_id": 2,
+        "x_utm": 246735,
+        "y_utm": 2545855,
+        "lon": 72.52917934,
+        "lat": 23.0018106,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          246735.0,
+          2545855.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_077",
+        "block_id": 24,
+        "fold_id": 2,
+        "x_utm": 263795,
+        "y_utm": 2536225,
+        "lon": 72.69697996,
+        "lat": 22.91739767,
+        "tier3_map_class": 5,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2024-02-13",
+        "imagery_source": "Vivid Advanced (GE01, 0.46m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          263795.0,
+          2536225.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_078",
+        "block_id": 21,
+        "fold_id": 4,
+        "x_utm": 247595,
+        "y_utm": 2538995,
+        "lon": 72.5386853,
+        "lat": 22.94002905,
+        "tier3_map_class": 5,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2024-05-17",
+        "imagery_source": "Vivid Advanced (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          247595.0,
+          2538995.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_079",
+        "block_id": 9,
+        "fold_id": 1,
+        "x_utm": 263235,
+        "y_utm": 2555135,
+        "lon": 72.68861702,
+        "lat": 23.08800137,
+        "tier3_map_class": 5,
+        "wc2021_class": 3,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-05-16",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          263235.0,
+          2555135.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_080",
+        "block_id": 20,
+        "fold_id": 3,
+        "x_utm": 238685,
+        "y_utm": 2538515,
+        "lon": 72.45194613,
+        "lat": 22.9343263,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2024-10-17",
+        "imagery_source": "Vivid Advanced (WV02, 0.50m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          238685.0,
+          2538515.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_081",
+        "block_id": 17,
+        "fold_id": 3,
+        "x_utm": 250095,
+        "y_utm": 2542405,
+        "lon": 72.56249514,
+        "lat": 22.97118143,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2025-10-13",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          250095.0,
+          2542405.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_082",
+        "block_id": 7,
+        "fold_id": 4,
+        "x_utm": 252425,
+        "y_utm": 2559275,
+        "lon": 72.58248783,
+        "lat": 23.12378637,
+        "tier3_map_class": 3,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          252425.0,
+          2559275.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_083",
+        "block_id": 18,
+        "fold_id": 4,
+        "x_utm": 260205,
+        "y_utm": 2543205,
+        "lon": 72.66091625,
+        "lat": 22.97988746,
+        "tier3_map_class": 1,
+        "wc2021_class": 4,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2026-01-16",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          260205.0,
+          2543205.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_084",
+        "block_id": 4,
+        "fold_id": 4,
+        "x_utm": 262305,
+        "y_utm": 2564575,
+        "lon": 72.67807682,
+        "lat": 23.17307227,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2026-05-16",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          262305.0,
+          2564575.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_085",
+        "block_id": 18,
+        "fold_id": 4,
+        "x_utm": 254895,
+        "y_utm": 2542955,
+        "lon": 72.60919391,
+        "lat": 22.97685831,
+        "tier3_map_class": 5,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-02-20",
+        "imagery_source": "Vivid Mosaic Metro (LG02, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          254895.0,
+          2542955.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_086",
+        "block_id": 4,
+        "fold_id": 4,
+        "x_utm": 263145,
+        "y_utm": 2559535,
+        "lon": 72.68705848,
+        "lat": 23.12770261,
+        "tier3_map_class": 5,
+        "wc2021_class": 3,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2024-03-26",
+        "imagery_source": "Vivid Advanced (WV02, 0.50m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          263145.0,
+          2559535.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_087",
+        "block_id": 6,
+        "fold_id": 3,
+        "x_utm": 246805,
+        "y_utm": 2555455,
+        "lon": 72.5282803,
+        "lat": 23.08846083,
+        "tier3_map_class": 5,
+        "wc2021_class": 4,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          246805.0,
+          2555455.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_088",
+        "block_id": 13,
+        "fold_id": 2,
+        "x_utm": 255085,
+        "y_utm": 2551865,
+        "lon": 72.60962835,
+        "lat": 23.05730376,
+        "tier3_map_class": 5,
+        "wc2021_class": 4,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          255085.0,
+          2551865.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_089",
+        "block_id": 19,
+        "fold_id": 0,
+        "x_utm": 262165,
+        "y_utm": 2542875,
+        "lon": 72.68007383,
+        "lat": 22.97718984,
+        "tier3_map_class": 1,
+        "wc2021_class": 4,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2026-01-16",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          262165.0,
+          2542875.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_090",
+        "block_id": 11,
+        "fold_id": 0,
+        "x_utm": 243785,
+        "y_utm": 2552505,
+        "lon": 72.49931284,
+        "lat": 23.0613738,
+        "tier3_map_class": 1,
+        "wc2021_class": 4,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-05-08",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          243785.0,
+          2552505.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_091",
+        "block_id": 10,
+        "fold_id": 4,
+        "x_utm": 240225,
+        "y_utm": 2552455,
+        "lon": 72.46460139,
+        "lat": 23.06036914,
+        "tier3_map_class": 4,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2026-05-08",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          240225.0,
+          2552455.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_092",
+        "block_id": 15,
+        "fold_id": 1,
+        "x_utm": 240405,
+        "y_utm": 2543335,
+        "lon": 72.46789496,
+        "lat": 22.97809334,
+        "tier3_map_class": 5,
+        "wc2021_class": 4,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-05-08",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          240405.0,
+          2543335.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_093",
+        "block_id": 6,
+        "fold_id": 3,
+        "x_utm": 244955,
+        "y_utm": 2558705,
+        "lon": 72.50969247,
+        "lat": 23.11750764,
+        "tier3_map_class": 5,
+        "wc2021_class": 3,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          244955.0,
+          2558705.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_094",
+        "block_id": 18,
+        "fold_id": 4,
+        "x_utm": 259895,
+        "y_utm": 2543725,
+        "lon": 72.65781334,
+        "lat": 22.98453627,
+        "tier3_map_class": 4,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          259895.0,
+          2543725.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_095",
+        "block_id": 13,
+        "fold_id": 2,
+        "x_utm": 257525,
+        "y_utm": 2548435,
+        "lon": 72.63396805,
+        "lat": 23.026704,
+        "tier3_map_class": 1,
+        "wc2021_class": 1,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          257525.0,
+          2548435.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_096",
+        "block_id": 15,
+        "fold_id": 1,
+        "x_utm": 237365,
+        "y_utm": 2540875,
+        "lon": 72.43868385,
+        "lat": 22.95541689,
+        "tier3_map_class": 1,
+        "wc2021_class": 1,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2026-05-08",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          237365.0,
+          2540875.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_097",
+        "block_id": 7,
+        "fold_id": 4,
+        "x_utm": 250715,
+        "y_utm": 2555565,
+        "lon": 72.56640549,
+        "lat": 23.09004634,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          250715.0,
+          2555565.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_098",
+        "block_id": 2,
+        "fold_id": 2,
+        "x_utm": 250005,
+        "y_utm": 2560915,
+        "lon": 72.55860555,
+        "lat": 23.13822357,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          250005.0,
+          2560915.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_099",
+        "block_id": 7,
+        "fold_id": 4,
+        "x_utm": 248125,
+        "y_utm": 2553375,
+        "lon": 72.54149862,
+        "lat": 23.06988997,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          248125.0,
+          2553375.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_100",
+        "block_id": 5,
+        "fold_id": 2,
+        "x_utm": 239585,
+        "y_utm": 2559055,
+        "lon": 72.45723871,
+        "lat": 23.11982995,
+        "tier3_map_class": 5,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2026-01-27",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          239585.0,
+          2559055.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_101",
+        "block_id": 20,
+        "fold_id": 3,
+        "x_utm": 239625,
+        "y_utm": 2535575,
+        "lon": 72.46159962,
+        "lat": 22.90794074,
+        "tier3_map_class": 4,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2024-10-17",
+        "imagery_source": "Vivid Advanced (WV02, 0.50m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          239625.0,
+          2535575.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_102",
+        "block_id": 7,
+        "fold_id": 4,
+        "x_utm": 253145,
+        "y_utm": 2558535,
+        "lon": 72.589633,
+        "lat": 23.11721525,
+        "tier3_map_class": 5,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          253145.0,
+          2558535.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_103",
+        "block_id": 9,
+        "fold_id": 1,
+        "x_utm": 266525,
+        "y_utm": 2555405,
+        "lon": 72.72067427,
+        "lat": 23.0909052,
+        "tier3_map_class": 1,
+        "wc2021_class": 4,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2026-05-16",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          266525.0,
+          2555405.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_104",
+        "block_id": 3,
+        "fold_id": 3,
+        "x_utm": 255205,
+        "y_utm": 2559855,
+        "lon": 72.60952272,
+        "lat": 23.12943477,
+        "tier3_map_class": 4,
+        "wc2021_class": 3,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          255205.0,
+          2559855.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_105",
+        "block_id": 0,
+        "fold_id": 0,
+        "x_utm": 236985,
+        "y_utm": 2562585,
+        "lon": 72.43126414,
+        "lat": 23.15127411,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-01-27",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          236985.0,
+          2562585.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_106",
+        "block_id": 22,
+        "fold_id": 0,
+        "x_utm": 251865,
+        "y_utm": 2534995,
+        "lon": 72.58093649,
+        "lat": 22.90456749,
+        "tier3_map_class": 4,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2024-01-05",
+        "imagery_source": "Vivid Advanced (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          251865.0,
+          2534995.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_107",
+        "block_id": 22,
+        "fold_id": 0,
+        "x_utm": 253115,
+        "y_utm": 2537595,
+        "lon": 72.59269975,
+        "lat": 22.92821891,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2024-01-05",
+        "imagery_source": "Vivid Advanced (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          253115.0,
+          2537595.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_108",
+        "block_id": 17,
+        "fold_id": 3,
+        "x_utm": 251325,
+        "y_utm": 2546495,
+        "lon": 72.5738242,
+        "lat": 23.00827898,
+        "tier3_map_class": 1,
+        "wc2021_class": 1,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          251325.0,
+          2546495.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_109",
+        "block_id": 1,
+        "fold_id": 1,
+        "x_utm": 244725,
+        "y_utm": 2565175,
+        "lon": 72.50636766,
+        "lat": 23.17586191,
+        "tier3_map_class": 4,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          244725.0,
+          2565175.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_110",
+        "block_id": 12,
+        "fold_id": 1,
+        "x_utm": 252735,
+        "y_utm": 2552225,
+        "lon": 72.58665001,
+        "lat": 23.06020445,
+        "tier3_map_class": 5,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          252735.0,
+          2552225.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_111",
+        "block_id": 13,
+        "fold_id": 2,
+        "x_utm": 259705,
+        "y_utm": 2552535,
+        "lon": 72.65458527,
+        "lat": 23.06402634,
+        "tier3_map_class": 3,
+        "wc2021_class": 2,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          259705.0,
+          2552535.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_112",
+        "block_id": 24,
+        "fold_id": 2,
+        "x_utm": 262075,
+        "y_utm": 2540445,
+        "lon": 72.67957103,
+        "lat": 22.95524371,
+        "tier3_map_class": 2,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2026-01-16",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          262075.0,
+          2540445.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_113",
+        "block_id": 1,
+        "fold_id": 1,
+        "x_utm": 244245,
+        "y_utm": 2559675,
+        "lon": 72.50260287,
+        "lat": 23.12615202,
+        "tier3_map_class": 5,
+        "wc2021_class": 2,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-01-27",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          244245.0,
+          2559675.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_114",
+        "block_id": 6,
+        "fold_id": 3,
+        "x_utm": 241715,
+        "y_utm": 2557335,
+        "lon": 72.47831109,
+        "lat": 23.10464158,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-01-27",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          241715.0,
+          2557335.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_115",
+        "block_id": 8,
+        "fold_id": 0,
+        "x_utm": 260165,
+        "y_utm": 2555625,
+        "lon": 72.65858915,
+        "lat": 23.09198256,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          260165.0,
+          2555625.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_116",
+        "block_id": 9,
+        "fold_id": 1,
+        "x_utm": 263975,
+        "y_utm": 2554185,
+        "lon": 72.69598285,
+        "lat": 23.07953221,
+        "tier3_map_class": 5,
+        "wc2021_class": 3,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-05-16",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          263975.0,
+          2554185.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_117",
+        "block_id": 1,
+        "fold_id": 1,
+        "x_utm": 246935,
+        "y_utm": 2562145,
+        "lon": 72.52844242,
+        "lat": 23.14885708,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          246935.0,
+          2562145.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_118",
+        "block_id": 2,
+        "fold_id": 2,
+        "x_utm": 251515,
+        "y_utm": 2560895,
+        "lon": 72.57334487,
+        "lat": 23.1382707,
+        "tier3_map_class": 2,
+        "wc2021_class": 3,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          251515.0,
+          2560895.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_119",
+        "block_id": 16,
+        "fold_id": 2,
+        "x_utm": 246885,
+        "y_utm": 2542245,
+        "lon": 72.5312342,
+        "lat": 22.96925304,
+        "tier3_map_class": 4,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          246885.0,
+          2542245.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_120",
+        "block_id": 1,
+        "fold_id": 1,
+        "x_utm": 243515,
+        "y_utm": 2561315,
+        "lon": 72.4952048,
+        "lat": 23.14083939,
+        "tier3_map_class": 4,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2026-01-27",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          243515.0,
+          2561315.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_121",
+        "block_id": 8,
+        "fold_id": 0,
+        "x_utm": 254145,
+        "y_utm": 2554385,
+        "lon": 72.60005651,
+        "lat": 23.07990881,
+        "tier3_map_class": 1,
+        "wc2021_class": 4,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          254145.0,
+          2554385.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_122",
+        "block_id": 2,
+        "fold_id": 2,
+        "x_utm": 249915,
+        "y_utm": 2560375,
+        "lon": 72.55781556,
+        "lat": 23.13333643,
+        "tier3_map_class": 3,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          249915.0,
+          2560375.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_123",
+        "block_id": 4,
+        "fold_id": 4,
+        "x_utm": 266495,
+        "y_utm": 2565275,
+        "lon": 72.71887439,
+        "lat": 23.17998863,
+        "tier3_map_class": 4,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2024-03-26",
+        "imagery_source": "Vivid Advanced (WV02, 0.50m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          266495.0,
+          2565275.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_124",
+        "block_id": 24,
+        "fold_id": 2,
+        "x_utm": 262065,
+        "y_utm": 2537845,
+        "lon": 72.67987381,
+        "lat": 22.9317745,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2024-02-13",
+        "imagery_source": "Vivid Advanced (GE01, 0.46m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          262065.0,
+          2537845.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_125",
+        "block_id": 18,
+        "fold_id": 4,
+        "x_utm": 260285,
+        "y_utm": 2541885,
+        "lon": 72.66190117,
+        "lat": 22.96798476,
+        "tier3_map_class": 3,
+        "wc2021_class": 2,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2026-01-16",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          260285.0,
+          2541885.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_126",
+        "block_id": 14,
+        "fold_id": 3,
+        "x_utm": 264185,
+        "y_utm": 2547575,
+        "lon": 72.69904603,
+        "lat": 23.01989978,
+        "tier3_map_class": 2,
+        "wc2021_class": 5,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-05-16",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          264185.0,
+          2547575.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_127",
+        "block_id": 14,
+        "fold_id": 3,
+        "x_utm": 262345,
+        "y_utm": 2549285,
+        "lon": 72.68083945,
+        "lat": 23.03507224,
+        "tier3_map_class": 1,
+        "wc2021_class": 4,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2026-05-16",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          262345.0,
+          2549285.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_128",
+        "block_id": 8,
+        "fold_id": 0,
+        "x_utm": 257585,
+        "y_utm": 2558575,
+        "lon": 72.63295132,
+        "lat": 23.11823259,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          257585.0,
+          2558575.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_129",
+        "block_id": 19,
+        "fold_id": 0,
+        "x_utm": 260695,
+        "y_utm": 2540925,
+        "lon": 72.66604641,
+        "lat": 22.95937875,
+        "tier3_map_class": 4,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2026-01-16",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          260695.0,
+          2540925.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_130",
+        "block_id": 17,
+        "fold_id": 3,
+        "x_utm": 251745,
+        "y_utm": 2545815,
+        "lon": 72.57802866,
+        "lat": 23.00220448,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          251745.0,
+          2545815.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_131",
+        "block_id": 16,
+        "fold_id": 2,
+        "x_utm": 242295,
+        "y_utm": 2543245,
+        "lon": 72.48633142,
+        "lat": 22.9775745,
+        "tier3_map_class": 3,
+        "wc2021_class": 4,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-05-08",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          242295.0,
+          2543245.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_132",
+        "block_id": 2,
+        "fold_id": 2,
+        "x_utm": 251255,
+        "y_utm": 2561175,
+        "lon": 72.57076197,
+        "lat": 23.14075864,
+        "tier3_map_class": 5,
+        "wc2021_class": 3,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          251255.0,
+          2561175.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_133",
+        "block_id": 20,
+        "fold_id": 3,
+        "x_utm": 236535,
+        "y_utm": 2539565,
+        "lon": 72.43081899,
+        "lat": 22.94346406,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-05-08",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          236535.0,
+          2539565.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_134",
+        "block_id": 5,
+        "fold_id": 2,
+        "x_utm": 239725,
+        "y_utm": 2556625,
+        "lon": 72.45901762,
+        "lat": 23.09792269,
+        "tier3_map_class": 5,
+        "wc2021_class": 2,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-01-27",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          239725.0,
+          2556625.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_135",
+        "block_id": 13,
+        "fold_id": 2,
+        "x_utm": 258975,
+        "y_utm": 2552215,
+        "lon": 72.64751493,
+        "lat": 23.06103222,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          258975.0,
+          2552215.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_136",
+        "block_id": 9,
+        "fold_id": 1,
+        "x_utm": 260875,
+        "y_utm": 2557905,
+        "lon": 72.66516026,
+        "lat": 23.11266399,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          260875.0,
+          2557905.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_137",
+        "block_id": 11,
+        "fold_id": 0,
+        "x_utm": 243355,
+        "y_utm": 2549255,
+        "lon": 72.49566181,
+        "lat": 23.03197701,
+        "tier3_map_class": 3,
+        "wc2021_class": 2,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-05-08",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          243355.0,
+          2549255.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_138",
+        "block_id": 9,
+        "fold_id": 1,
+        "x_utm": 266285,
+        "y_utm": 2557525,
+        "lon": 72.71800928,
+        "lat": 23.11000678,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-05-16",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          266285.0,
+          2557525.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_139",
+        "block_id": 6,
+        "fold_id": 3,
+        "x_utm": 245125,
+        "y_utm": 2555355,
+        "lon": 72.51190847,
+        "lat": 23.08730085,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          245125.0,
+          2555355.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_140",
+        "block_id": 2,
+        "fold_id": 2,
+        "x_utm": 249665,
+        "y_utm": 2562365,
+        "lon": 72.55505004,
+        "lat": 23.15125841,
+        "tier3_map_class": 1,
+        "wc2021_class": 4,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          249665.0,
+          2562365.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_141",
+        "block_id": 8,
+        "fold_id": 0,
+        "x_utm": 257445,
+        "y_utm": 2555545,
+        "lon": 72.63206498,
+        "lat": 23.09086458,
+        "tier3_map_class": 5,
+        "wc2021_class": 3,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          257445.0,
+          2555545.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_142",
+        "block_id": 20,
+        "fold_id": 3,
+        "x_utm": 235415,
+        "y_utm": 2538415,
+        "lon": 72.4201026,
+        "lat": 22.93290893,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2024-10-17",
+        "imagery_source": "Vivid Advanced (WV02, 0.50m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          235415.0,
+          2538415.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_143",
+        "block_id": 5,
+        "fold_id": 2,
+        "x_utm": 240535,
+        "y_utm": 2555655,
+        "lon": 72.46708361,
+        "lat": 23.08929602,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2026-01-27",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          240535.0,
+          2555655.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_144",
+        "block_id": 0,
+        "fold_id": 0,
+        "x_utm": 239715,
+        "y_utm": 2562935,
+        "lon": 72.45784666,
+        "lat": 23.15486492,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-01-27",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          239715.0,
+          2562935.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_145",
+        "block_id": 8,
+        "fold_id": 0,
+        "x_utm": 254815,
+        "y_utm": 2554765,
+        "lon": 72.60653163,
+        "lat": 23.0834377,
+        "tier3_map_class": 4,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          254815.0,
+          2554765.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_146",
+        "block_id": 22,
+        "fold_id": 0,
+        "x_utm": 251055,
+        "y_utm": 2538745,
+        "lon": 72.57244206,
+        "lat": 22.93829232,
+        "tier3_map_class": 2,
+        "wc2021_class": 3,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2024-01-05",
+        "imagery_source": "Vivid Advanced (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          251055.0,
+          2538745.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_147",
+        "block_id": 5,
+        "fold_id": 2,
+        "x_utm": 239115,
+        "y_utm": 2558485,
+        "lon": 72.45275015,
+        "lat": 23.11461205,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-01-27",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          239115.0,
+          2558485.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_148",
+        "block_id": 10,
+        "fold_id": 4,
+        "x_utm": 235815,
+        "y_utm": 2551955,
+        "lon": 72.42167925,
+        "lat": 23.05516092,
+        "tier3_map_class": 5,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2026-05-08",
+        "imagery_source": "Vivid (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          235815.0,
+          2551955.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_149",
+        "block_id": 4,
+        "fold_id": 4,
+        "x_utm": 262035,
+        "y_utm": 2561895,
+        "lon": 72.67585865,
+        "lat": 23.14884423,
+        "tier3_map_class": 1,
+        "wc2021_class": 4,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          262035.0,
+          2561895.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_150",
+        "block_id": 20,
+        "fold_id": 3,
+        "x_utm": 237725,
+        "y_utm": 2534925,
+        "lon": 72.44320071,
+        "lat": 22.90177783,
+        "tier3_map_class": 5,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2024-10-17",
+        "imagery_source": "Vivid Advanced (WV02, 0.50m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          237725.0,
+          2534925.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_151",
+        "block_id": 4,
+        "fold_id": 4,
+        "x_utm": 262365,
+        "y_utm": 2563475,
+        "lon": 72.67883381,
+        "lat": 23.16315252,
+        "tier3_map_class": 2,
+        "wc2021_class": 5,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-05-16",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          262365.0,
+          2563475.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_152",
+        "block_id": 24,
+        "fold_id": 2,
+        "x_utm": 263725,
+        "y_utm": 2535255,
+        "lon": 72.6964459,
+        "lat": 22.90863235,
+        "tier3_map_class": 5,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2024-02-13",
+        "imagery_source": "Vivid Advanced (GE01, 0.46m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          263725.0,
+          2535255.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_153",
+        "block_id": 17,
+        "fold_id": 3,
+        "x_utm": 251085,
+        "y_utm": 2544965,
+        "lon": 72.57173147,
+        "lat": 22.99443439,
+        "tier3_map_class": 4,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          251085.0,
+          2544965.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_154",
+        "block_id": 14,
+        "fold_id": 3,
+        "x_utm": 262615,
+        "y_utm": 2552225,
+        "lon": 72.6830184,
+        "lat": 23.06164719,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2026-05-16",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          262615.0,
+          2552225.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_155",
+        "block_id": 19,
+        "fold_id": 0,
+        "x_utm": 261145,
+        "y_utm": 2543035,
+        "lon": 72.67010595,
+        "lat": 22.97848808,
+        "tier3_map_class": 2,
+        "wc2021_class": 3,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-01-16",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          261145.0,
+          2543035.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_156",
+        "block_id": 9,
+        "fold_id": 1,
+        "x_utm": 261815,
+        "y_utm": 2553905,
+        "lon": 72.67495429,
+        "lat": 23.07669606,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          261815.0,
+          2553905.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_157",
+        "block_id": 16,
+        "fold_id": 2,
+        "x_utm": 242005,
+        "y_utm": 2543825,
+        "lon": 72.48340785,
+        "lat": 22.98276396,
+        "tier3_map_class": 4,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2026-05-08",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          242005.0,
+          2543825.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_158",
+        "block_id": 8,
+        "fold_id": 0,
+        "x_utm": 257685,
+        "y_utm": 2557455,
+        "lon": 72.63410438,
+        "lat": 23.10813859,
+        "tier3_map_class": 5,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          257685.0,
+          2557455.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_159",
+        "block_id": 17,
+        "fold_id": 3,
+        "x_utm": 248355,
+        "y_utm": 2542855,
+        "lon": 72.54546225,
+        "lat": 22.97498095,
+        "tier3_map_class": 4,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          248355.0,
+          2542855.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_160",
+        "block_id": 0,
+        "fold_id": 0,
+        "x_utm": 240675,
+        "y_utm": 2564815,
+        "lon": 72.46689641,
+        "lat": 23.17198174,
+        "tier3_map_class": 5,
+        "wc2021_class": 3,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-01-27",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          240675.0,
+          2564815.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_161",
+        "block_id": 6,
+        "fold_id": 3,
+        "x_utm": 245045,
+        "y_utm": 2556925,
+        "lon": 72.51086693,
+        "lat": 23.10145744,
+        "tier3_map_class": 4,
+        "wc2021_class": 3,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          245045.0,
+          2556925.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_162",
+        "block_id": 10,
+        "fold_id": 4,
+        "x_utm": 237845,
+        "y_utm": 2550785,
+        "lon": 72.44167539,
+        "lat": 23.04492426,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2026-05-08",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          237845.0,
+          2550785.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_163",
+        "block_id": 13,
+        "fold_id": 2,
+        "x_utm": 257265,
+        "y_utm": 2548445,
+        "lon": 72.6314311,
+        "lat": 23.02675631,
+        "tier3_map_class": 1,
+        "wc2021_class": 1,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          257265.0,
+          2548445.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_164",
+        "block_id": 11,
+        "fold_id": 0,
+        "x_utm": 245035,
+        "y_utm": 2551325,
+        "lon": 72.51169994,
+        "lat": 23.05091703,
+        "tier3_map_class": 1,
+        "wc2021_class": 4,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          245035.0,
+          2551325.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_165",
+        "block_id": 3,
+        "fold_id": 3,
+        "x_utm": 258955,
+        "y_utm": 2560305,
+        "lon": 72.64604731,
+        "lat": 23.13404707,
+        "tier3_map_class": 1,
+        "wc2021_class": 4,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          258955.0,
+          2560305.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_166",
+        "block_id": 24,
+        "fold_id": 2,
+        "x_utm": 265055,
+        "y_utm": 2539655,
+        "lon": 72.7087364,
+        "lat": 22.94853541,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2026-01-16",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          265055.0,
+          2539655.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_167",
+        "block_id": 18,
+        "fold_id": 4,
+        "x_utm": 255925,
+        "y_utm": 2543665,
+        "lon": 72.6191217,
+        "lat": 22.98341771,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          255925.0,
+          2543665.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_168",
+        "block_id": 10,
+        "fold_id": 4,
+        "x_utm": 239575,
+        "y_utm": 2549755,
+        "lon": 72.45871976,
+        "lat": 23.03590122,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-05-08",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          239575.0,
+          2549755.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_169",
+        "block_id": 0,
+        "fold_id": 0,
+        "x_utm": 236625,
+        "y_utm": 2564975,
+        "lon": 72.42733873,
+        "lat": 23.1727844,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2026-01-27",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          236625.0,
+          2564975.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_170",
+        "block_id": 1,
+        "fold_id": 1,
+        "x_utm": 246165,
+        "y_utm": 2564295,
+        "lon": 72.52057033,
+        "lat": 23.16814224,
+        "tier3_map_class": 1,
+        "wc2021_class": 3,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          246165.0,
+          2564295.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_171",
+        "block_id": 11,
+        "fold_id": 0,
+        "x_utm": 247695,
+        "y_utm": 2550145,
+        "lon": 72.53783499,
+        "lat": 23.04067386,
+        "tier3_map_class": 5,
+        "wc2021_class": 5,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          247695.0,
+          2550145.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_172",
+        "block_id": 3,
+        "fold_id": 3,
+        "x_utm": 254555,
+        "y_utm": 2562695,
+        "lon": 72.60272361,
+        "lat": 23.15497042,
+        "tier3_map_class": 4,
+        "wc2021_class": 3,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          254555.0,
+          2562695.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_173",
+        "block_id": 5,
+        "fold_id": 2,
+        "x_utm": 235355,
+        "y_utm": 2557945,
+        "lon": 72.41615992,
+        "lat": 23.10914218,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-02-26",
+        "imagery_source": "Vivid (LG02, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          235355.0,
+          2557945.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_174",
+        "block_id": 15,
+        "fold_id": 1,
+        "x_utm": 240295,
+        "y_utm": 2544815,
+        "lon": 72.46657359,
+        "lat": 22.9914326,
+        "tier3_map_class": 1,
+        "wc2021_class": 3,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-05-08",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          240295.0,
+          2544815.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_175",
+        "block_id": 4,
+        "fold_id": 4,
+        "x_utm": 262465,
+        "y_utm": 2561265,
+        "lon": 72.6801536,
+        "lat": 23.14321982,
+        "tier3_map_class": 5,
+        "wc2021_class": 4,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-05-16",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          262465.0,
+          2561265.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_176",
+        "block_id": 4,
+        "fold_id": 4,
+        "x_utm": 262915,
+        "y_utm": 2563045,
+        "lon": 72.68426946,
+        "lat": 23.15935047,
+        "tier3_map_class": 2,
+        "wc2021_class": 3,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-05-16",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          262915.0,
+          2563045.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_177",
+        "block_id": 15,
+        "fold_id": 1,
+        "x_utm": 236105,
+        "y_utm": 2546035,
+        "lon": 72.42552276,
+        "lat": 23.00178349,
+        "tier3_map_class": 3,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2026-05-08",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          236105.0,
+          2546035.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_178",
+        "block_id": 1,
+        "fold_id": 1,
+        "x_utm": 247605,
+        "y_utm": 2563825,
+        "lon": 72.53470369,
+        "lat": 23.16412133,
+        "tier3_map_class": 1,
+        "wc2021_class": 3,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          247605.0,
+          2563825.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_179",
+        "block_id": 3,
+        "fold_id": 3,
+        "x_utm": 259225,
+        "y_utm": 2564995,
+        "lon": 72.64794304,
+        "lat": 23.17641659,
+        "tier3_map_class": 2,
+        "wc2021_class": 3,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          259225.0,
+          2564995.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_180",
+        "block_id": 23,
+        "fold_id": 1,
+        "x_utm": 260255,
+        "y_utm": 2538815,
+        "lon": 72.66208522,
+        "lat": 22.9402708,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2024-02-13",
+        "imagery_source": "Vivid Advanced (GE01, 0.46m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          260255.0,
+          2538815.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_181",
+        "block_id": 22,
+        "fold_id": 0,
+        "x_utm": 250175,
+        "y_utm": 2538285,
+        "lon": 72.56394113,
+        "lat": 22.93400921,
+        "tier3_map_class": 4,
+        "wc2021_class": 3,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2024-01-05",
+        "imagery_source": "Vivid Advanced (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          250175.0,
+          2538285.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_182",
+        "block_id": 0,
+        "fold_id": 0,
+        "x_utm": 238575,
+        "y_utm": 2560245,
+        "lon": 72.44718105,
+        "lat": 23.13040962,
+        "tier3_map_class": 1,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2026-01-27",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          238575.0,
+          2560245.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_183",
+        "block_id": 3,
+        "fold_id": 3,
+        "x_utm": 255485,
+        "y_utm": 2563835,
+        "lon": 72.61161833,
+        "lat": 23.16539726,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          255485.0,
+          2563835.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_184",
+        "block_id": 5,
+        "fold_id": 2,
+        "x_utm": 241095,
+        "y_utm": 2556245,
+        "lon": 72.47244661,
+        "lat": 23.09470806,
+        "tier3_map_class": 2,
+        "wc2021_class": 3,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-01-27",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          241095.0,
+          2556245.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_185",
+        "block_id": 19,
+        "fold_id": 0,
+        "x_utm": 261805,
+        "y_utm": 2542335,
+        "lon": 72.67664785,
+        "lat": 22.97226436,
+        "tier3_map_class": 5,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2026-01-16",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          261805.0,
+          2542335.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_186",
+        "block_id": 18,
+        "fold_id": 4,
+        "x_utm": 255485,
+        "y_utm": 2541155,
+        "lon": 72.61523019,
+        "lat": 22.96069888,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-02-20",
+        "imagery_source": "Vivid Mosaic Metro (LG02, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          255485.0,
+          2541155.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_187",
+        "block_id": 19,
+        "fold_id": 0,
+        "x_utm": 260845,
+        "y_utm": 2545375,
+        "lon": 72.66681851,
+        "lat": 22.99956573,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          260845.0,
+          2545375.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_188",
+        "block_id": 1,
+        "fold_id": 1,
+        "x_utm": 245535,
+        "y_utm": 2561055,
+        "lon": 72.5149607,
+        "lat": 23.13880512,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          245535.0,
+          2561055.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_189",
+        "block_id": 14,
+        "fold_id": 3,
+        "x_utm": 262255,
+        "y_utm": 2552605,
+        "lon": 72.67944802,
+        "lat": 23.06502551,
+        "tier3_map_class": 5,
+        "wc2021_class": 3,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          262255.0,
+          2552605.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_190",
+        "block_id": 12,
+        "fold_id": 1,
+        "x_utm": 251445,
+        "y_utm": 2548675,
+        "lon": 72.57464214,
+        "lat": 23.02797206,
+        "tier3_map_class": 1,
+        "wc2021_class": 1,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          251445.0,
+          2548675.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_191",
+        "block_id": 1,
+        "fold_id": 1,
+        "x_utm": 245355,
+        "y_utm": 2564855,
+        "lon": 72.51257067,
+        "lat": 23.17307134,
+        "tier3_map_class": 5,
+        "wc2021_class": 1,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          245355.0,
+          2564855.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_192",
+        "block_id": 8,
+        "fold_id": 0,
+        "x_utm": 255175,
+        "y_utm": 2554875,
+        "lon": 72.61002599,
+        "lat": 23.08448371,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          255175.0,
+          2554875.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_193",
+        "block_id": 9,
+        "fold_id": 1,
+        "x_utm": 265195,
+        "y_utm": 2555595,
+        "lon": 72.70766889,
+        "lat": 23.09243223,
+        "tier3_map_class": 4,
+        "wc2021_class": 3,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-05-16",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          265195.0,
+          2555595.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_194",
+        "block_id": 24,
+        "fold_id": 2,
+        "x_utm": 265085,
+        "y_utm": 2536375,
+        "lon": 72.70952704,
+        "lat": 22.91893347,
+        "tier3_map_class": 4,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2024-02-13",
+        "imagery_source": "Vivid Advanced (GE01, 0.46m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          265085.0,
+          2536375.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_195",
+        "block_id": 2,
+        "fold_id": 2,
+        "x_utm": 252445,
+        "y_utm": 2559675,
+        "lon": 72.58261827,
+        "lat": 23.12739945,
+        "tier3_map_class": 2,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          252445.0,
+          2559675.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_196",
+        "block_id": 12,
+        "fold_id": 1,
+        "x_utm": 253295,
+        "y_utm": 2552585,
+        "lon": 72.59205414,
+        "lat": 23.06353692,
+        "tier3_map_class": 1,
+        "wc2021_class": 3,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          253295.0,
+          2552585.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_197",
+        "block_id": 9,
+        "fold_id": 1,
+        "x_utm": 264875,
+        "y_utm": 2556445,
+        "lon": 72.70441635,
+        "lat": 23.10005899,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-05-16",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          264875.0,
+          2556445.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_198",
+        "block_id": 2,
+        "fold_id": 2,
+        "x_utm": 253095,
+        "y_utm": 2562405,
+        "lon": 72.58852031,
+        "lat": 23.15213553,
+        "tier3_map_class": 2,
+        "wc2021_class": 4,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          253095.0,
+          2562405.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_199",
+        "block_id": 2,
+        "fold_id": 2,
+        "x_utm": 249795,
+        "y_utm": 2561465,
+        "lon": 72.55646617,
+        "lat": 23.14315557,
+        "tier3_map_class": 1,
+        "wc2021_class": 4,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          249795.0,
+          2561465.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_200",
+        "block_id": 10,
+        "fold_id": 4,
+        "x_utm": 237815,
+        "y_utm": 2549095,
+        "lon": 72.441671,
+        "lat": 23.02966836,
+        "tier3_map_class": 4,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2026-05-08",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          237815.0,
+          2549095.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_201",
+        "block_id": 4,
+        "fold_id": 4,
+        "x_utm": 261735,
+        "y_utm": 2563125,
+        "lon": 72.67273864,
+        "lat": 23.15990272,
+        "tier3_map_class": 1,
+        "wc2021_class": 3,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          261735.0,
+          2563125.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_202",
+        "block_id": 2,
+        "fold_id": 2,
+        "x_utm": 252465,
+        "y_utm": 2563465,
+        "lon": 72.58219965,
+        "lat": 23.16160797,
+        "tier3_map_class": 3,
+        "wc2021_class": 4,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          252465.0,
+          2563465.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_203",
+        "block_id": 5,
+        "fold_id": 2,
+        "x_utm": 241515,
+        "y_utm": 2554625,
+        "lon": 72.47681686,
+        "lat": 23.08015387,
+        "tier3_map_class": 1,
+        "wc2021_class": 4,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2026-01-27",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          241515.0,
+          2554625.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_204",
+        "block_id": 21,
+        "fold_id": 4,
+        "x_utm": 245205,
+        "y_utm": 2535005,
+        "lon": 72.51605306,
+        "lat": 22.90365619,
+        "tier3_map_class": 4,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2024-01-05",
+        "imagery_source": "Vivid Advanced (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          245205.0,
+          2535005.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_205",
+        "block_id": 16,
+        "fold_id": 2,
+        "x_utm": 242355,
+        "y_utm": 2541365,
+        "lon": 72.48723004,
+        "lat": 22.96061725,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2026-05-08",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          242355.0,
+          2541365.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_206",
+        "block_id": 4,
+        "fold_id": 4,
+        "x_utm": 260845,
+        "y_utm": 2560885,
+        "lon": 72.66440171,
+        "lat": 23.13955644,
+        "tier3_map_class": 4,
+        "wc2021_class": 4,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          260845.0,
+          2560885.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_207",
+        "block_id": 22,
+        "fold_id": 0,
+        "x_utm": 253225,
+        "y_utm": 2540325,
+        "lon": 72.59333582,
+        "lat": 22.95287481,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2026-02-20",
+        "imagery_source": "Vivid Mosaic Metro (LG02, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          253225.0,
+          2540325.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_208",
+        "block_id": 17,
+        "fold_id": 3,
+        "x_utm": 251085,
+        "y_utm": 2542315,
+        "lon": 72.57215915,
+        "lat": 22.9705173,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2025-10-13",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          251085.0,
+          2542315.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_209",
+        "block_id": 2,
+        "fold_id": 2,
+        "x_utm": 250595,
+        "y_utm": 2560575,
+        "lon": 72.56441879,
+        "lat": 23.13524415,
+        "tier3_map_class": 5,
+        "wc2021_class": 3,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          250595.0,
+          2560575.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_210",
+        "block_id": 19,
+        "fold_id": 0,
+        "x_utm": 261225,
+        "y_utm": 2546585,
+        "lon": 72.67033583,
+        "lat": 23.01054168,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          261225.0,
+          2546585.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_211",
+        "block_id": 6,
+        "fold_id": 3,
+        "x_utm": 246015,
+        "y_utm": 2557325,
+        "lon": 72.52026389,
+        "lat": 23.1052164,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          246015.0,
+          2557325.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_212",
+        "block_id": 0,
+        "fold_id": 0,
+        "x_utm": 239345,
+        "y_utm": 2565065,
+        "lon": 72.45387208,
+        "lat": 23.17402834,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-01-27",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          239345.0,
+          2565065.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_213",
+        "block_id": 6,
+        "fold_id": 3,
+        "x_utm": 242225,
+        "y_utm": 2557165,
+        "lon": 72.48331521,
+        "lat": 23.10318686,
+        "tier3_map_class": 1,
+        "wc2021_class": 1,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2026-01-27",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          242225.0,
+          2557165.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_214",
+        "block_id": 11,
+        "fold_id": 0,
+        "x_utm": 242425,
+        "y_utm": 2549235,
+        "lon": 72.48659696,
+        "lat": 23.03165264,
+        "tier3_map_class": 5,
+        "wc2021_class": 4,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-05-08",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          242425.0,
+          2549235.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_215",
+        "block_id": 21,
+        "fold_id": 4,
+        "x_utm": 241935,
+        "y_utm": 2539055,
+        "lon": 72.48352269,
+        "lat": 22.93970513,
+        "tier3_map_class": 2,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2024-01-05",
+        "imagery_source": "Vivid Advanced (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          241935.0,
+          2539055.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_216",
+        "block_id": 4,
+        "fold_id": 4,
+        "x_utm": 266175,
+        "y_utm": 2563015,
+        "lon": 72.71609645,
+        "lat": 23.15954445,
+        "tier3_map_class": 5,
+        "wc2021_class": 3,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2024-03-26",
+        "imagery_source": "Vivid Advanced (WV02, 0.50m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          266175.0,
+          2563015.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_217",
+        "block_id": 18,
+        "fold_id": 4,
+        "x_utm": 255275,
+        "y_utm": 2543895,
+        "lon": 72.61274888,
+        "lat": 22.98539822,
+        "tier3_map_class": 1,
+        "wc2021_class": 1,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          255275.0,
+          2543895.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_218",
+        "block_id": 10,
+        "fold_id": 4,
+        "x_utm": 240505,
+        "y_utm": 2549685,
+        "lon": 72.46779985,
+        "lat": 23.035415,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-05-08",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          240505.0,
+          2549685.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_219",
+        "block_id": 12,
+        "fold_id": 1,
+        "x_utm": 252095,
+        "y_utm": 2552895,
+        "lon": 72.58029961,
+        "lat": 23.06615591,
+        "tier3_map_class": 3,
+        "wc2021_class": 2,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          252095.0,
+          2552895.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_220",
+        "block_id": 19,
+        "fold_id": 0,
+        "x_utm": 263295,
+        "y_utm": 2544685,
+        "lon": 72.69081148,
+        "lat": 22.99368798,
+        "tier3_map_class": 1,
+        "wc2021_class": 4,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-05-16",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          263295.0,
+          2544685.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_221",
+        "block_id": 3,
+        "fold_id": 3,
+        "x_utm": 258415,
+        "y_utm": 2562725,
+        "lon": 72.64039481,
+        "lat": 23.15581019,
+        "tier3_map_class": 3,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          258415.0,
+          2562725.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_222",
+        "block_id": 11,
+        "fold_id": 0,
+        "x_utm": 246925,
+        "y_utm": 2552765,
+        "lon": 72.52989461,
+        "lat": 23.06420211,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          246925.0,
+          2552765.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_223",
+        "block_id": 12,
+        "fold_id": 1,
+        "x_utm": 250865,
+        "y_utm": 2550505,
+        "lon": 72.56869004,
+        "lat": 23.04440141,
+        "tier3_map_class": 4,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          250865.0,
+          2550505.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_224",
+        "block_id": 6,
+        "fold_id": 3,
+        "x_utm": 246855,
+        "y_utm": 2556815,
+        "lon": 72.52854344,
+        "lat": 23.10074233,
+        "tier3_map_class": 3,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          246855.0,
+          2556815.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_225",
+        "block_id": 20,
+        "fold_id": 3,
+        "x_utm": 238605,
+        "y_utm": 2535215,
+        "lon": 72.45172394,
+        "lat": 22.90453273,
+        "tier3_map_class": 1,
+        "wc2021_class": 1,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2024-10-17",
+        "imagery_source": "Vivid Advanced (WV02, 0.50m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          238605.0,
+          2535215.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_226",
+        "block_id": 23,
+        "fold_id": 1,
+        "x_utm": 255295,
+        "y_utm": 2539195,
+        "lon": 72.6136888,
+        "lat": 22.94298077,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2024-02-13",
+        "imagery_source": "Vivid Advanced (GE01, 0.46m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          255295.0,
+          2539195.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_227",
+        "block_id": 0,
+        "fold_id": 0,
+        "x_utm": 240685,
+        "y_utm": 2560835,
+        "lon": 72.46766958,
+        "lat": 23.13606618,
+        "tier3_map_class": 5,
+        "wc2021_class": 4,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2026-01-27",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          240685.0,
+          2560835.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_228",
+        "block_id": 23,
+        "fold_id": 1,
+        "x_utm": 256055,
+        "y_utm": 2539525,
+        "lon": 72.62104313,
+        "lat": 22.94607051,
+        "tier3_map_class": 5,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-02-20",
+        "imagery_source": "Vivid Mosaic Metro (LG02, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          256055.0,
+          2539525.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_229",
+        "block_id": 2,
+        "fold_id": 2,
+        "x_utm": 248795,
+        "y_utm": 2559855,
+        "lon": 72.54697142,
+        "lat": 23.1284737,
+        "tier3_map_class": 4,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          248795.0,
+          2559855.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_230",
+        "block_id": 5,
+        "fold_id": 2,
+        "x_utm": 237625,
+        "y_utm": 2554815,
+        "lon": 72.43884149,
+        "lat": 23.08125749,
+        "tier3_map_class": 4,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2026-01-27",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          237625.0,
+          2554815.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_231",
+        "block_id": 10,
+        "fold_id": 4,
+        "x_utm": 237495,
+        "y_utm": 2546875,
+        "lon": 72.43892954,
+        "lat": 23.00958378,
+        "tier3_map_class": 1,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2026-05-08",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          237495.0,
+          2546875.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_232",
+        "block_id": 0,
+        "fold_id": 0,
+        "x_utm": 239445,
+        "y_utm": 2560735,
+        "lon": 72.45558666,
+        "lat": 23.13496883,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-01-27",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          239445.0,
+          2560735.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_233",
+        "block_id": 1,
+        "fold_id": 1,
+        "x_utm": 244455,
+        "y_utm": 2564725,
+        "lon": 72.50380748,
+        "lat": 23.17175904,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          244455.0,
+          2564725.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_234",
+        "block_id": 17,
+        "fold_id": 3,
+        "x_utm": 251945,
+        "y_utm": 2546035,
+        "lon": 72.57994309,
+        "lat": 23.00421988,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          251945.0,
+          2546035.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_235",
+        "block_id": 18,
+        "fold_id": 4,
+        "x_utm": 259545,
+        "y_utm": 2542375,
+        "lon": 72.65461178,
+        "lat": 22.97230086,
+        "tier3_map_class": 4,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2026-01-16",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          259545.0,
+          2542375.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_236",
+        "block_id": 10,
+        "fold_id": 4,
+        "x_utm": 237595,
+        "y_utm": 2547515,
+        "lon": 72.43979536,
+        "lat": 23.01537515,
+        "tier3_map_class": 1,
+        "wc2021_class": 3,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-05-08",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          237595.0,
+          2547515.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_237",
+        "block_id": 24,
+        "fold_id": 2,
+        "x_utm": 262205,
+        "y_utm": 2535245,
+        "lon": 72.68163758,
+        "lat": 22.90832657,
+        "tier3_map_class": 1,
+        "wc2021_class": 1,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2024-02-13",
+        "imagery_source": "Vivid Advanced (GE01, 0.46m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          262205.0,
+          2535245.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_238",
+        "block_id": 7,
+        "fold_id": 4,
+        "x_utm": 248705,
+        "y_utm": 2556825,
+        "lon": 72.54659052,
+        "lat": 23.10111429,
+        "tier3_map_class": 5,
+        "wc2021_class": 3,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          248705.0,
+          2556825.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_239",
+        "block_id": 20,
+        "fold_id": 3,
+        "x_utm": 239145,
+        "y_utm": 2537375,
+        "lon": 72.45662036,
+        "lat": 22.9241102,
+        "tier3_map_class": 2,
+        "wc2021_class": 4,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2024-10-17",
+        "imagery_source": "Vivid Advanced (WV02, 0.50m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          239145.0,
+          2537375.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_240",
+        "block_id": 24,
+        "fold_id": 2,
+        "x_utm": 262875,
+        "y_utm": 2538085,
+        "lon": 72.68773042,
+        "lat": 22.93405599,
+        "tier3_map_class": 4,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2024-02-13",
+        "imagery_source": "Vivid Advanced (GE01, 0.46m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          262875.0,
+          2538085.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_241",
+        "block_id": 6,
+        "fold_id": 3,
+        "x_utm": 246015,
+        "y_utm": 2556815,
+        "lon": 72.52034844,
+        "lat": 23.10061374,
+        "tier3_map_class": 2,
+        "wc2021_class": 3,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          246015.0,
+          2556815.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_242",
+        "block_id": 23,
+        "fold_id": 1,
+        "x_utm": 257905,
+        "y_utm": 2535725,
+        "lon": 72.63966723,
+        "lat": 22.9120418,
+        "tier3_map_class": 4,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2024-02-13",
+        "imagery_source": "Vivid Advanced (GE01, 0.46m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          257905.0,
+          2535725.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_243",
+        "block_id": 15,
+        "fold_id": 1,
+        "x_utm": 240845,
+        "y_utm": 2542865,
+        "lon": 72.47226246,
+        "lat": 22.97392025,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-05-08",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          240845.0,
+          2542865.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_244",
+        "block_id": 17,
+        "fold_id": 3,
+        "x_utm": 250495,
+        "y_utm": 2545245,
+        "lon": 72.56593445,
+        "lat": 22.99687315,
+        "tier3_map_class": 1,
+        "wc2021_class": 1,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          250495.0,
+          2545245.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_245",
+        "block_id": 13,
+        "fold_id": 2,
+        "x_utm": 254155,
+        "y_utm": 2551945,
+        "lon": 72.60054487,
+        "lat": 23.0578883,
+        "tier3_map_class": 4,
+        "wc2021_class": 2,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          254155.0,
+          2551945.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_246",
+        "block_id": 0,
+        "fold_id": 0,
+        "x_utm": 237865,
+        "y_utm": 2565695,
+        "lon": 72.43931805,
+        "lat": 23.1794792,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2026-01-27",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          237865.0,
+          2565695.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_247",
+        "block_id": 11,
+        "fold_id": 0,
+        "x_utm": 243705,
+        "y_utm": 2551325,
+        "lon": 72.49872949,
+        "lat": 23.05071226,
+        "tier3_map_class": 4,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2026-05-08",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          243705.0,
+          2551325.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_248",
+        "block_id": 19,
+        "fold_id": 0,
+        "x_utm": 266465,
+        "y_utm": 2542745,
+        "lon": 72.72201141,
+        "lat": 22.97662468,
+        "tier3_map_class": 4,
+        "wc2021_class": 3,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2026-01-16",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          266465.0,
+          2542745.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_249",
+        "block_id": 12,
+        "fold_id": 1,
+        "x_utm": 251075,
+        "y_utm": 2547785,
+        "lon": 72.57117822,
+        "lat": 23.0198842,
+        "tier3_map_class": 2,
+        "wc2021_class": 5,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          251075.0,
+          2547785.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_250",
+        "block_id": 3,
+        "fold_id": 3,
+        "x_utm": 258995,
+        "y_utm": 2560865,
+        "lon": 72.64634942,
+        "lat": 23.13910726,
+        "tier3_map_class": 1,
+        "wc2021_class": 3,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          258995.0,
+          2560865.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_251",
+        "block_id": 22,
+        "fold_id": 0,
+        "x_utm": 253035,
+        "y_utm": 2537065,
+        "lon": 72.59200483,
+        "lat": 22.92342356,
+        "tier3_map_class": 5,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2024-01-05",
+        "imagery_source": "Vivid Advanced (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          253035.0,
+          2537065.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_252",
+        "block_id": 3,
+        "fold_id": 3,
+        "x_utm": 258925,
+        "y_utm": 2559965,
+        "lon": 72.64580813,
+        "lat": 23.13097399,
+        "tier3_map_class": 1,
+        "wc2021_class": 3,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          258925.0,
+          2559965.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_253",
+        "block_id": 14,
+        "fold_id": 3,
+        "x_utm": 265225,
+        "y_utm": 2550475,
+        "lon": 72.70874479,
+        "lat": 23.0462228,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2026-05-16",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          265225.0,
+          2550475.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_254",
+        "block_id": 1,
+        "fold_id": 1,
+        "x_utm": 245165,
+        "y_utm": 2564445,
+        "lon": 72.51078452,
+        "lat": 23.16934189,
+        "tier3_map_class": 1,
+        "wc2021_class": 4,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          245165.0,
+          2564445.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_255",
+        "block_id": 12,
+        "fold_id": 1,
+        "x_utm": 248415,
+        "y_utm": 2552165,
+        "lon": 72.54452552,
+        "lat": 23.05901368,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          248415.0,
+          2552165.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_256",
+        "block_id": 17,
+        "fold_id": 3,
+        "x_utm": 252965,
+        "y_utm": 2542965,
+        "lon": 72.59037947,
+        "lat": 22.97666354,
+        "tier3_map_class": 5,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          252965.0,
+          2542965.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_257",
+        "block_id": 21,
+        "fold_id": 4,
+        "x_utm": 245715,
+        "y_utm": 2536895,
+        "lon": 72.52071098,
+        "lat": 22.92079117,
+        "tier3_map_class": 1,
+        "wc2021_class": 4,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2024-01-05",
+        "imagery_source": "Vivid Advanced (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          245715.0,
+          2536895.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_258",
+        "block_id": 22,
+        "fold_id": 0,
+        "x_utm": 251255,
+        "y_utm": 2538055,
+        "lon": 72.57450197,
+        "lat": 22.93209461,
+        "tier3_map_class": 5,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2024-01-05",
+        "imagery_source": "Vivid Advanced (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          251255.0,
+          2538055.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_259",
+        "block_id": 0,
+        "fold_id": 0,
+        "x_utm": 235985,
+        "y_utm": 2561065,
+        "lon": 72.4217678,
+        "lat": 23.13739801,
+        "tier3_map_class": 4,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2026-02-26",
+        "imagery_source": "Vivid (LG02, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          235985.0,
+          2561065.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_260",
+        "block_id": 7,
+        "fold_id": 4,
+        "x_utm": 248045,
+        "y_utm": 2559255,
+        "lon": 72.53975165,
+        "lat": 23.12294466,
+        "tier3_map_class": 1,
+        "wc2021_class": 4,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          248045.0,
+          2559255.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_261",
+        "block_id": 9,
+        "fold_id": 1,
+        "x_utm": 264625,
+        "y_utm": 2557775,
+        "lon": 72.70177267,
+        "lat": 23.1120281,
+        "tier3_map_class": 5,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-05-16",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          264625.0,
+          2557775.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_262",
+        "block_id": 2,
+        "fold_id": 2,
+        "x_utm": 252305,
+        "y_utm": 2562905,
+        "lon": 72.58072874,
+        "lat": 23.15652988,
+        "tier3_map_class": 1,
+        "wc2021_class": 4,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          252305.0,
+          2562905.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_263",
+        "block_id": 1,
+        "fold_id": 1,
+        "x_utm": 244575,
+        "y_utm": 2564115,
+        "lon": 72.50508087,
+        "lat": 23.16627258,
+        "tier3_map_class": 2,
+        "wc2021_class": 4,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          244575.0,
+          2564115.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_264",
+        "block_id": 14,
+        "fold_id": 3,
+        "x_utm": 265075,
+        "y_utm": 2552255,
+        "lon": 72.70700956,
+        "lat": 23.06226808,
+        "tier3_map_class": 1,
+        "wc2021_class": 1,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2026-05-16",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          265075.0,
+          2552255.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_265",
+        "block_id": 3,
+        "fold_id": 3,
+        "x_utm": 254635,
+        "y_utm": 2562345,
+        "lon": 72.60356066,
+        "lat": 23.15182343,
+        "tier3_map_class": 5,
+        "wc2021_class": 4,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          254635.0,
+          2562345.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_266",
+        "block_id": 23,
+        "fold_id": 1,
+        "x_utm": 259665,
+        "y_utm": 2538635,
+        "lon": 72.65636342,
+        "lat": 22.93856129,
+        "tier3_map_class": 3,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2024-02-13",
+        "imagery_source": "Vivid Advanced (GE01, 0.46m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          259665.0,
+          2538635.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_267",
+        "block_id": 4,
+        "fold_id": 4,
+        "x_utm": 263515,
+        "y_utm": 2561505,
+        "lon": 72.69036466,
+        "lat": 23.14553661,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2023-11-22",
+        "imagery_source": "Vivid Advanced (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          263515.0,
+          2561505.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_268",
+        "block_id": 10,
+        "fold_id": 4,
+        "x_utm": 237365,
+        "y_utm": 2547925,
+        "lon": 72.4374831,
+        "lat": 23.01903883,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2026-05-08",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          237365.0,
+          2547925.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_269",
+        "block_id": 24,
+        "fold_id": 2,
+        "x_utm": 265405,
+        "y_utm": 2540135,
+        "lon": 72.71207473,
+        "lat": 22.95291726,
+        "tier3_map_class": 2,
+        "wc2021_class": 3,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-01-16",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          265405.0,
+          2540135.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_270",
+        "block_id": 3,
+        "fold_id": 3,
+        "x_utm": 259865,
+        "y_utm": 2562745,
+        "lon": 72.65454489,
+        "lat": 23.15620213,
+        "tier3_map_class": 2,
+        "wc2021_class": 3,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          259865.0,
+          2562745.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_271",
+        "block_id": 4,
+        "fold_id": 4,
+        "x_utm": 260665,
+        "y_utm": 2564475,
+        "lon": 72.66208244,
+        "lat": 23.17193271,
+        "tier3_map_class": 1,
+        "wc2021_class": 3,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          260665.0,
+          2564475.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_272",
+        "block_id": 0,
+        "fold_id": 0,
+        "x_utm": 238775,
+        "y_utm": 2561345,
+        "lon": 72.44894466,
+        "lat": 23.14036795,
+        "tier3_map_class": 1,
+        "wc2021_class": 4,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2026-01-27",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          238775.0,
+          2561345.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_273",
+        "block_id": 4,
+        "fold_id": 4,
+        "x_utm": 260495,
+        "y_utm": 2560545,
+        "lon": 72.66103906,
+        "lat": 23.13643702,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          260495.0,
+          2560545.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_274",
+        "block_id": 7,
+        "fold_id": 4,
+        "x_utm": 252235,
+        "y_utm": 2556145,
+        "lon": 72.58114019,
+        "lat": 23.09550895,
+        "tier3_map_class": 4,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          252235.0,
+          2556145.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_275",
+        "block_id": 6,
+        "fold_id": 3,
+        "x_utm": 247575,
+        "y_utm": 2557425,
+        "lon": 72.53546726,
+        "lat": 23.10635742,
+        "tier3_map_class": 2,
+        "wc2021_class": 4,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          247575.0,
+          2557425.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_276",
+        "block_id": 5,
+        "fold_id": 2,
+        "x_utm": 237375,
+        "y_utm": 2558345,
+        "lon": 72.43579811,
+        "lat": 23.11307351,
+        "tier3_map_class": 4,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2026-01-27",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          237375.0,
+          2558345.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_277",
+        "block_id": 21,
+        "fold_id": 4,
+        "x_utm": 247355,
+        "y_utm": 2536675,
+        "lon": 72.53672553,
+        "lat": 22.91905442,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2024-01-05",
+        "imagery_source": "Vivid Advanced (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          247355.0,
+          2536675.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_278",
+        "block_id": 6,
+        "fold_id": 3,
+        "x_utm": 247715,
+        "y_utm": 2556215,
+        "lon": 72.5370324,
+        "lat": 23.09545857,
+        "tier3_map_class": 1,
+        "wc2021_class": 4,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          247715.0,
+          2556215.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_279",
+        "block_id": 20,
+        "fold_id": 3,
+        "x_utm": 238635,
+        "y_utm": 2540285,
+        "lon": 72.45115971,
+        "lat": 22.9502919,
+        "tier3_map_class": 1,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2026-05-08",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          238635.0,
+          2540285.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_280",
+        "block_id": 8,
+        "fold_id": 0,
+        "x_utm": 259465,
+        "y_utm": 2555705,
+        "lon": 72.65174721,
+        "lat": 23.09260315,
+        "tier3_map_class": 4,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          259465.0,
+          2555705.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_281",
+        "block_id": 13,
+        "fold_id": 2,
+        "x_utm": 260185,
+        "y_utm": 2552555,
+        "lon": 72.6592642,
+        "lat": 23.0642763,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          260185.0,
+          2552555.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_282",
+        "block_id": 23,
+        "fold_id": 1,
+        "x_utm": 259055,
+        "y_utm": 2539305,
+        "lon": 72.65031441,
+        "lat": 22.94452069,
+        "tier3_map_class": 1,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2026-01-16",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          259055.0,
+          2539305.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_283",
+        "block_id": 19,
+        "fold_id": 0,
+        "x_utm": 266145,
+        "y_utm": 2546425,
+        "lon": 72.71833357,
+        "lat": 23.00979644,
+        "tier3_map_class": 3,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2026-05-16",
+        "imagery_source": "Vivid Mosaic Metro (LG04, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          266145.0,
+          2546425.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_284",
+        "block_id": 12,
+        "fold_id": 1,
+        "x_utm": 253845,
+        "y_utm": 2551545,
+        "lon": 72.59758542,
+        "lat": 23.05423219,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          253845.0,
+          2551545.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_285",
+        "block_id": 12,
+        "fold_id": 1,
+        "x_utm": 249685,
+        "y_utm": 2551135,
+        "lon": 72.55707986,
+        "lat": 23.04990982,
+        "tier3_map_class": 4,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          249685.0,
+          2551135.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_286",
+        "block_id": 16,
+        "fold_id": 2,
+        "x_utm": 241635,
+        "y_utm": 2546535,
+        "lon": 72.47934714,
+        "lat": 23.00716348,
+        "tier3_map_class": 2,
+        "wc2021_class": 3,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-05-08",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          241635.0,
+          2546535.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_287",
+        "block_id": 4,
+        "fold_id": 4,
+        "x_utm": 262075,
+        "y_utm": 2565545,
+        "lon": 72.67568022,
+        "lat": 23.18179414,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          262075.0,
+          2565545.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_288",
+        "block_id": 11,
+        "fold_id": 0,
+        "x_utm": 243035,
+        "y_utm": 2550465,
+        "lon": 72.49233935,
+        "lat": 23.04284746,
+        "tier3_map_class": 3,
+        "wc2021_class": 4,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2026-05-08",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          243035.0,
+          2550465.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_289",
+        "block_id": 9,
+        "fold_id": 1,
+        "x_utm": 265545,
+        "y_utm": 2558545,
+        "lon": 72.71063217,
+        "lat": 23.11910873,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 3,
+        "Notes": null,
+        "imagery_date": "2024-03-26",
+        "imagery_source": "Vivid Advanced (WV02, 0.50m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          265545.0,
+          2558545.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_290",
+        "block_id": 10,
+        "fold_id": 4,
+        "x_utm": 238425,
+        "y_utm": 2550315,
+        "lon": 72.44741114,
+        "lat": 23.04077424,
+        "tier3_map_class": 5,
+        "wc2021_class": 4,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-05-08",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          238425.0,
+          2550315.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_291",
+        "block_id": 2,
+        "fold_id": 2,
+        "x_utm": 254045,
+        "y_utm": 2563065,
+        "lon": 72.59768621,
+        "lat": 23.15823392,
+        "tier3_map_class": 5,
+        "wc2021_class": 4,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          254045.0,
+          2563065.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_292",
+        "block_id": 7,
+        "fold_id": 4,
+        "x_utm": 254015,
+        "y_utm": 2558325,
+        "lon": 72.59815591,
+        "lat": 23.11544946,
+        "tier3_map_class": 4,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          254015.0,
+          2558325.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_293",
+        "block_id": 1,
+        "fold_id": 1,
+        "x_utm": 246835,
+        "y_utm": 2560905,
+        "lon": 72.52767184,
+        "lat": 23.13765097,
+        "tier3_map_class": 3,
+        "wc2021_class": 3,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          246835.0,
+          2560905.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_294",
+        "block_id": 7,
+        "fold_id": 4,
+        "x_utm": 252345,
+        "y_utm": 2558165,
+        "lon": 72.58188678,
+        "lat": 23.11375639,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          252345.0,
+          2558165.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_295",
+        "block_id": 22,
+        "fold_id": 0,
+        "x_utm": 253365,
+        "y_utm": 2536125,
+        "lon": 72.59537004,
+        "lat": 22.9149883,
+        "tier3_map_class": 1,
+        "wc2021_class": 1,
+        "human_verified_class": 1,
+        "Notes": null,
+        "imagery_date": "2024-01-05",
+        "imagery_source": "Vivid Advanced (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          253365.0,
+          2536125.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_296",
+        "block_id": 6,
+        "fold_id": 3,
+        "x_utm": 247385,
+        "y_utm": 2556005,
+        "lon": 72.53384764,
+        "lat": 23.09351306,
+        "tier3_map_class": 4,
+        "wc2021_class": 2,
+        "human_verified_class": 4,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          247385.0,
+          2556005.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_297",
+        "block_id": 12,
+        "fold_id": 1,
+        "x_utm": 248945,
+        "y_utm": 2552165,
+        "lon": 72.54969467,
+        "lat": 23.05909394,
+        "tier3_map_class": 5,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2025-12-17",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          248945.0,
+          2552165.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_298",
+        "block_id": 23,
+        "fold_id": 1,
+        "x_utm": 258925,
+        "y_utm": 2537855,
+        "lon": 72.64927356,
+        "lat": 22.93141439,
+        "tier3_map_class": 5,
+        "wc2021_class": 4,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2024-02-13",
+        "imagery_source": "Vivid Advanced (GE01, 0.46m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          258925.0,
+          2537855.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_299",
+        "block_id": 8,
+        "fold_id": 0,
+        "x_utm": 258185,
+        "y_utm": 2554035,
+        "lon": 72.63952256,
+        "lat": 23.07734401,
+        "tier3_map_class": 2,
+        "wc2021_class": 2,
+        "human_verified_class": 2,
+        "Notes": null,
+        "imagery_date": "2026-04-28",
+        "imagery_source": "Vivid Mosaic Metro (LG05, 0.34m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          258185.0,
+          2554035.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "PT_300",
+        "block_id": 16,
+        "fold_id": 2,
+        "x_utm": 241755,
+        "y_utm": 2541915,
+        "lon": 72.4812907,
+        "lat": 22.96548804,
+        "tier3_map_class": 5,
+        "wc2021_class": 4,
+        "human_verified_class": 5,
+        "Notes": null,
+        "imagery_date": "2026-05-08",
+        "imagery_source": "Vivid Mosaic Metro (WV03, 0.31m)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          241755.0,
+          2541915.0
+        ]
+      }
+    }
+  ]
+}

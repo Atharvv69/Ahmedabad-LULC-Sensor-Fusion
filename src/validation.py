@@ -545,3 +545,60 @@ def run_independent_mcnemar_and_bootstrap(
         "f1_gain_ci95_high": float(f1_hi),
     }
 
+
+def compute_stratum_weighted_oa(
+    y_true: np.ndarray,
+    y_pred: np.ndarray,
+    strata: np.ndarray,
+    stratum_weights: dict[int, float],
+) -> tuple[float, float]:
+    """Compute Olofsson stratum-weighted Overall Accuracy and its 95% confidence interval."""
+    oa_weighted = 0.0
+    var_weighted = 0.0
+    for h, w_h in stratum_weights.items():
+        mask = strata == h
+        n_h = int(mask.sum())
+        if n_h == 0:
+            continue
+        acc_h = float((y_pred[mask] == y_true[mask]).mean())
+        oa_weighted += float(w_h) * acc_h
+        var_weighted += (float(w_h) ** 2) * acc_h * (1.0 - acc_h) / max(n_h - 1, 1)
+    return float(oa_weighted), float(1.96 * np.sqrt(max(0.0, var_weighted)))
+
+
+def evaluate_human_verified_spatial_cv(
+    X: np.ndarray,
+    y: np.ndarray,
+    groups: np.ndarray,
+    strata: np.ndarray,
+    stratum_weights: dict[int, float],
+    feature_names: Sequence[str],
+    rf_params: dict[str, Any],
+) -> dict[str, Any]:
+    """Run 5-fold GroupKFold spatial CV strictly on the 300 human-verified points."""
+    oof_pred = np.empty_like(y)
+    gkf = GroupKFold(n_splits=5)
+    for train_idx, val_idx in gkf.split(X, y, groups=groups):
+        clf = RandomForestClassifier(**rf_params)
+        clf.fit(X[train_idx], y[train_idx])
+        oof_pred[val_idx] = clf.predict(X[val_idx])
+
+    oa = float(accuracy_score(y, oof_pred))
+    kappa = float(cohen_kappa_score(y, oof_pred))
+    macro_f1 = float(f1_score(y, oof_pred, average="macro", zero_division=0))
+    macro_iou = float(jaccard_score(y, oof_pred, average="macro", zero_division=0))
+    sw_oa, sw_ci95 = compute_stratum_weighted_oa(y, oof_pred, strata, stratum_weights)
+
+    return {
+        "n_features": len(feature_names),
+        "n_points": int(len(y)),
+        "oof_oa": oa,
+        "stratum_weighted_oof_oa": sw_oa,
+        "stratum_weighted_oof_ci95": sw_ci95,
+        "kappa": kappa,
+        "macro_f1": macro_f1,
+        "macro_iou": macro_iou,
+        "oof_pred": oof_pred,
+    }
+
+

@@ -1,0 +1,23 @@
+# Large local raster files
+data/raw/*.tif
+data/processed/*.tif
+
+# Keep labeled GeoJSONs and outputs tracked
+!data/labels/*.geojson
+!outputs/
+!outputs/**
+
+# Jupyter & Python caches
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment & credentials
+.env
+.venv/
+venv/
+*.egg-info/
+.DS_Store
+Thumbs.db
